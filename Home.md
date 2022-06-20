@@ -100,6 +100,8 @@ Select more than one item in a window or on the desktop, or select text in a doc
 Delete the selected item without moving it to the Recycle Bin first | Shift + Delete
 Open the next menu to the right, or open a submenu | Right arrow
 Open the next menu to the left, or close a submenu | Left arrow
+Stop or leave the current task | Esc
+Take a screenshot of your whole screen and copy it to the clipboard. (You can change this shortcut so it also opens screen snipping, which lets you edit your screenshot. Select Start  > Settings  > Accessibility  > Keyboard , and set Use the Print Screen button to open screen snipping to On.) | PrtScn
 
 <!--EndFragment-->
 </body>
