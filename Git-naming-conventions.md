@@ -72,8 +72,6 @@ costume
 * Include the reason for change and difference in the previous behaviour
 **Message Footer** This should be used for referencing the issues using the following keywords: Start, Delivers, Fixes and Finishes. it should be inside a square bracket. Example:
 
-[Finish #5473]
-or in a case of multiple issues:
-or in a case of multiple issues:
-
-[Finishes #5473, #5487, #5493]
+`[Finish #5473]`
+or in a case of multiple issues:<br>
+`[Finishes #5473, #5487, #5493]`
